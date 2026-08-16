@@ -1,0 +1,16 @@
+{
+  "name": "eu-pharma-reg-codex",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A curated, self-verifying reference index of the EU pharmaceutical regulatory framework.",
+  "scripts": {
+    "build": "node verify.mjs",
+    "verify": "node verify.mjs",
+    "verify:strict": "node verify.mjs --strict",
+    "preview": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

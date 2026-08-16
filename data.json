@@ -1,0 +1,1772 @@
+{
+  "meta": {
+    "title": "EU Pharmaceutical Regulatory Codex",
+    "curated": "2026-07-06",
+    "lastChecked": null,
+    "linksTotal": 54,
+    "linksOk": null,
+    "dead": []
+  },
+  "categories": {
+    "leg": {
+      "label": "Core legislation",
+      "code": "L",
+      "color": "var(--c-leg)"
+    },
+    "gmp": {
+      "label": "GMP — EudraLex Volume 4",
+      "code": "V4",
+      "color": "var(--c-gmp)"
+    },
+    "gdp": {
+      "label": "Distribution (GDP)",
+      "code": "GDP",
+      "color": "var(--c-gdp)"
+    },
+    "ct": {
+      "label": "Clinical trials",
+      "code": "CT",
+      "color": "var(--c-ct)"
+    },
+    "pv": {
+      "label": "Pharmacovigilance",
+      "code": "PV",
+      "color": "var(--c-pv)"
+    },
+    "fmd": {
+      "label": "Falsified medicines",
+      "code": "FMD",
+      "color": "var(--c-fmd)"
+    },
+    "spec": {
+      "label": "Special product types",
+      "code": "SP",
+      "color": "var(--c-spec)"
+    },
+    "ich": {
+      "label": "ICH quality guidelines",
+      "code": "ICH",
+      "color": "var(--c-ich)"
+    },
+    "pharma": {
+      "label": "Pharmacopoeias",
+      "code": "PHC",
+      "color": "var(--c-pharma)"
+    },
+    "iso": {
+      "label": "ISO standards",
+      "code": "ISO",
+      "color": "var(--c-iso)"
+    }
+  },
+  "groupOrder": [
+    "leg",
+    "gmp",
+    "gdp",
+    "ct",
+    "pv",
+    "fmd",
+    "spec",
+    "ich",
+    "pharma",
+    "iso"
+  ],
+  "tierCats": {
+    "t1": [
+      "leg",
+      "spec",
+      "fmd",
+      "ct",
+      "pv",
+      "pharma"
+    ],
+    "t2": [
+      "gmp",
+      "gdp"
+    ],
+    "t3": [
+      "ich"
+    ],
+    "t4": [
+      "iso"
+    ]
+  },
+  "catTier": {
+    "leg": 1,
+    "spec": 1,
+    "fmd": 1,
+    "ct": 1,
+    "pv": 1,
+    "pharma": 1,
+    "gmp": 2,
+    "gdp": 2,
+    "ich": 3,
+    "iso": 4
+  },
+  "entryTier": {
+    "GVP Modules": 2,
+    "E6": 3,
+    "q4b": 3
+  },
+  "pfTier": {
+    "1": {
+      "nm": "Binding law & pharmacopoeia",
+      "enf": "Mandatory",
+      "cls": "enf-must",
+      "col": "var(--eu-blue-deep)"
+    },
+    "2": {
+      "nm": "Regulatory guidelines",
+      "enf": "Inspected",
+      "cls": "enf-exp",
+      "col": "var(--c-gmp)"
+    },
+    "3": {
+      "nm": "ICH / harmonised guidance",
+      "enf": "Adopted",
+      "cls": "enf-adopt",
+      "col": "var(--c-ich)"
+    },
+    "4": {
+      "nm": "ISO / voluntary standards",
+      "enf": "Voluntary",
+      "cls": "enf-vol",
+      "col": "var(--c-iso)"
+    }
+  },
+  "activities": [
+    {
+      "id": "mfg",
+      "label": "Manufacturing (GMP)",
+      "summary": "Making a licensed human medicine to GMP.",
+      "ids": [
+        "(EU) 2017/1572",
+        "2001/83/EC",
+        "pheur",
+        "V4-part1",
+        "V4-annex15",
+        "V4-annex16",
+        "Q10",
+        "Q9",
+        "Q8",
+        "ISO 14644",
+        "iso15378"
+      ]
+    },
+    {
+      "id": "sterile",
+      "label": "Sterile / aseptic",
+      "summary": "Sterile or aseptically produced products.",
+      "ids": [
+        "(EU) 2017/1572",
+        "pheur",
+        "Annex 1",
+        "V4-annex15",
+        "V4-annex16",
+        "Q9",
+        "ISO 14644",
+        "ISO 11137",
+        "iso11135",
+        "iso17665"
+      ]
+    },
+    {
+      "id": "gdp",
+      "label": "Distribution (GDP)",
+      "summary": "Wholesale distribution and supply-chain integrity.",
+      "ids": [
+        "2001/83/EC",
+        "2011/62/EU",
+        "2016/161",
+        "2013/C 343/01",
+        "GDP-api"
+      ]
+    },
+    {
+      "id": "cs",
+      "label": "Computerised systems & data integrity",
+      "summary": "GMP IT systems, audit trails and data governance.",
+      "ids": [
+        "(EU) 2017/1572",
+        "Annex 11",
+        "chapter4",
+        "V4-part1",
+        "Q9",
+        "ISO/IEC 27001"
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Batch release & QP certification",
+      "summary": "Certifying and releasing a batch to market.",
+      "ids": [
+        "(EU) 2017/1572",
+        "2001/83/EC",
+        "pheur",
+        "V4-annex16",
+        "Annex 21",
+        "V4-part1",
+        "Q10"
+      ]
+    },
+    {
+      "id": "ct",
+      "label": "Clinical trials & IMPs",
+      "summary": "Running a trial and supplying investigational product.",
+      "ids": [
+        "(EU) 536/2014",
+        "(EU) 2017/1569",
+        "Annex 13",
+        "E6"
+      ]
+    },
+    {
+      "id": "pv",
+      "label": "Pharmacovigilance & safety",
+      "summary": "Operating a pharmacovigilance system.",
+      "ids": [
+        "2010/84/EU",
+        "726/2004",
+        "GVP Modules"
+      ]
+    },
+    {
+      "id": "bio",
+      "label": "Biologics, ATMP & cell therapy",
+      "summary": "Gene, cell and tissue-engineered products.",
+      "ids": [
+        "(EC) 1394/2007",
+        "726/2004",
+        "2001/83/EC",
+        "V4-part4",
+        "Annex 2",
+        "V4-part1",
+        "Q5",
+        "Q9",
+        "Q10",
+        "iso20387"
+      ]
+    },
+    {
+      "id": "cmo",
+      "label": "Contract manufacturing (CMO oversight)",
+      "summary": "Outsourced manufacturing and supplier oversight.",
+      "ids": [
+        "(EU) 2017/1572",
+        "2001/83/EC",
+        "V4-part1",
+        "V4-annex16",
+        "Q10",
+        "ISO 19011",
+        "iso15378"
+      ]
+    },
+    {
+      "id": "qc",
+      "label": "QC laboratory & testing",
+      "summary": "Analytical testing and release decisions.",
+      "ids": [
+        "pheur",
+        "uspnf",
+        "V4-part1",
+        "Annex 8",
+        "Annex 19",
+        "ICH Q2",
+        "Q14",
+        "ICH Q3",
+        "q4b",
+        "iso17025"
+      ]
+    },
+    {
+      "id": "device",
+      "label": "Medical device QA (EU MDR)",
+      "summary": "Device quality under EU MDR.",
+      "caveat": "The governing law here is EU MDR — Regulation (EU) 2017/745 — which sits outside this pharmaceutical index. The standards below are what you lean on to demonstrate conformity.",
+      "ids": [
+        "iso13485",
+        "iso14971",
+        "iso10993",
+        "Q9"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "2001/83/EC",
+      "code": "2001/83/EC",
+      "title": "Community code for human medicinal products",
+      "cat": "leg",
+      "status": "revised",
+      "statusLabel": "consolidated",
+      "scope": "The founding Directive for human medicines in the EU.",
+      "kw": "community code directive marketing authorisation national procedure smpc labelling",
+      "detail": "The backbone Directive consolidating the rules for authorising, manufacturing, labelling and supervising medicinal products for human use across Member States. Almost every other instrument amends or supplements it.",
+      "applies": "Marketing authorisation holders, manufacturers, national competent authorities.",
+      "points": [
+        "Sets the national, mutual-recognition and decentralised authorisation routes",
+        "Defines the SmPC, labelling and package leaflet requirements",
+        "Basis for GMP, pharmacovigilance and classification of supply",
+        "Amended repeatedly (2004, 2010, 2011, 2012) — read the consolidated text"
+      ],
+      "related": [
+        "726/2004",
+        "2017/1572"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32001L0083"
+    },
+    {
+      "id": "726/2004",
+      "code": "726/2004",
+      "title": "Centralised procedure & the EMA",
+      "cat": "leg",
+      "status": "revised",
+      "statusLabel": "consolidated",
+      "scope": "Establishes the centralised authorisation route and the European Medicines Agency.",
+      "kw": "centralised procedure ema european medicines agency chmp community authorisation",
+      "detail": "Creates the single EU-wide authorisation granted by the European Commission on EMA opinion, and lays down the Agency's structure and remit. Mandatory route for biotech, advanced therapies, orphan and certain other products.",
+      "applies": "Applicants using the centralised procedure; EMA; European Commission.",
+      "points": [
+        "One authorisation valid in all Member States",
+        "Compulsory scope: biotech, ATMP, orphan, and defined therapeutic areas",
+        "Establishes the CHMP and EMA scientific committees",
+        "Framework for post-authorisation obligations and PAMs"
+      ],
+      "related": [
+        "2001/83/EC",
+        "1394/2007"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0726"
+    },
+    {
+      "id": "(EU) 2017/1572",
+      "code": "(EU) 2017/1572",
+      "title": "GMP principles for human medicinal products",
+      "cat": "leg",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Commission Directive setting the legally binding GMP principles for human medicines.",
+      "kw": "gmp principles directive 2003/94 repealed manufacturing authorisation qualified person",
+      "detail": "Supplements Directive 2001/83/EC with the binding principles of Good Manufacturing Practice for human medicinal products. It repealed and replaced the earlier Directive 2003/94/EC. The detailed interpretation of these principles lives in EudraLex Volume 4.",
+      "applies": "Holders of a manufacturing authorisation for human medicines.",
+      "points": [
+        "Legally binding GMP principles (Volume 4 is the guidance layer)",
+        "Requires an effective pharmaceutical quality system",
+        "Mandates a Qualified Person for batch certification",
+        "Replaced Directive 2003/94/EC"
+      ],
+      "related": [
+        "2001/83/EC",
+        "V4-part1",
+        "V4-annex16"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017L1572"
+    },
+    {
+      "id": "(EU) 2017/1569",
+      "code": "(EU) 2017/1569",
+      "title": "GMP for investigational medicinal products",
+      "cat": "leg",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Delegated Regulation on GMP for IMPs under the Clinical Trials Regulation.",
+      "kw": "imp investigational medicinal products gmp clinical trials delegated regulation annex 13",
+      "detail": "Sets the GMP requirements specific to investigational medicinal products used in clinical trials, operating alongside Regulation (EU) 536/2014. It effectively took over the territory of the former GMP Annex 13.",
+      "applies": "Manufacturers and importers of IMPs; sponsors of clinical trials.",
+      "points": [
+        "GMP tailored to the trial context (blinding, small batches, evolving processes)",
+        "Works together with the Clinical Trials Regulation",
+        "Superseded the role of the old Annex 13",
+        "Detailed guidance in Volume 4 Annex 13 / IMP guidance"
+      ],
+      "related": [
+        "536/2014"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R1569"
+    },
+    {
+      "id": "(EU) 2019/6",
+      "code": "(EU) 2019/6",
+      "title": "Veterinary medicinal products",
+      "cat": "leg",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The standalone code for veterinary medicines, replacing Directive 2001/82/EC.",
+      "kw": "veterinary medicinal products regulation 2019/6 animal health gmp veterinary",
+      "detail": "Separated veterinary medicines into their own regulatory regime. From 16 July 2026, veterinary GMP moves to dedicated Commission Implementing Regulations (EU) 2025/2091 and 2025/2154 rather than the shared Volume 4 guidelines.",
+      "applies": "Veterinary medicine manufacturers and MAHs.",
+      "points": [
+        "Repealed Directive 2001/82/EC",
+        "Dedicated veterinary GMP from 16 July 2026",
+        "Volume 4 covered both human and veterinary use only until 15 July 2026",
+        "Requirements remain aligned with human GMP in substance"
+      ],
+      "related": [],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0006"
+    },
+    {
+      "id": "V4-part1",
+      "code": "Vol 4 · Part I",
+      "title": "Basic requirements for medicinal products",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Chapters 1–9: the core GMP requirements for finished products.",
+      "kw": "part i chapters pharmaceutical quality system personnel premises documentation production quality control outsourced complaints recalls self inspection",
+      "detail": "The nine foundational chapters every human-medicine site is inspected against: Pharmaceutical Quality System, Personnel, Premises & Equipment, Documentation, Production, Quality Control, Outsourced Activities, Complaints & Recalls, and Self-Inspection.",
+      "applies": "All holders of a manufacturing authorisation for finished human medicines.",
+      "points": [
+        "Chapter 1 anchors the Pharmaceutical Quality System (aligned with ICH Q10)",
+        "Chapter 4 (Documentation) is under revision, expected mid-2026",
+        "Chapter 7 governs outsourced/contract activities",
+        "Chapter 6 covers QC, OOS handling and reference/retention samples"
+      ],
+      "related": [
+        "Q10",
+        "Q9",
+        "V4-annex16"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/e458c423-f564-4171-b344-030a461c567f_en?filename=vol4-chap1_2013-01_en.pdf"
+    },
+    {
+      "id": "Vol 4 · Part II",
+      "code": "Vol 4 · Part II",
+      "title": "Active substances used as starting materials",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "GMP for active pharmaceutical ingredients — the EU adoption of ICH Q7.",
+      "kw": "part ii active substance api starting material ich q7 drug substance manufacturing",
+      "detail": "The requirements for manufacturing active substances (APIs) intended for use in medicinal products. Text is essentially ICH Q7 as adopted in the EU framework.",
+      "applies": "API manufacturers, importers and distributors of active substances.",
+      "points": [
+        "EU implementation of ICH Q7",
+        "Covers process controls, validation and API quality",
+        "Basis for active-substance registration and GMP compliance",
+        "Complemented by GDP for active substances"
+      ],
+      "related": [
+        "Q7",
+        "GDP-api"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/bd537ccf-9271-4230-bca1-2d8cb655fd83_en?filename=2014-08_gmp_part1.pdf"
+    },
+    {
+      "id": "Vol 4 · Part III",
+      "code": "Vol 4 · Part III",
+      "title": "GMP related documents",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Supporting documents: Site Master File, ICH Q9, ICH Q10, MRA templates.",
+      "kw": "part iii site master file smf quality risk management pharmaceutical quality system mra qp declaration",
+      "detail": "A collection of GMP-supporting documents rather than requirements in themselves — including the Site Master File guidance, the adopted texts of ICH Q9 and Q10, MRA-related templates and the QP declaration template for imported products.",
+      "applies": "Quality units preparing SMFs, QP declarations and QRM documentation.",
+      "points": [
+        "Houses the adopted ICH Q9 and Q10 texts",
+        "Site Master File content and format",
+        "Template for the QP declaration on active-substance GMP",
+        "Not a compliance standard on its own"
+      ],
+      "related": [
+        "Q9",
+        "Q10"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/95af86f8-c82d-4ad0-85cb-27c7f56531b4_en?filename=2011_site_master_file_en.pdf"
+    },
+    {
+      "id": "V4-part4",
+      "code": "Vol 4 · Part IV",
+      "title": "GMP for Advanced Therapy Medicinal Products",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The self-standing GMP guideline for ATMPs — gene, cell and tissue-engineered products.",
+      "kw": "part iv atmp advanced therapy medicinal products gmp car-t car t cell gene therapy tissue engineered risk based proportionate",
+      "detail": "A dedicated, self-contained set of GMP guidelines for Advanced Therapy Medicinal Products, operational since 22 May 2018. For ATMPs it takes the place of Part I and Annex 2, applying a proportionate, risk-based approach suited to the small batch sizes, short shelf lives and often autologous nature of cell and gene therapies.",
+      "applies": "Manufacturers of gene therapy, somatic-cell therapy and tissue-engineered products.",
+      "points": [
+        "Self-standing GMP code written specifically for ATMPs",
+        "Replaces Part I and Annex 2 for ATMP manufacture",
+        "Risk-based, proportionate approach to ATMP production",
+        "Operational since 22 May 2018"
+      ],
+      "related": [
+        "1394/2007",
+        "Annex 2",
+        "V4-part1"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/ad33d9dd-03f0-4bef-af53-21308ce2187d_en?filename=2017_11_22_guidelines_gmp_for_atmps.pdf"
+    },
+    {
+      "id": "Annex 1",
+      "code": "Annex 1",
+      "title": "Manufacture of sterile medicinal products",
+      "cat": "gmp",
+      "status": "revised",
+      "statusLabel": "revised 2022",
+      "scope": "The sterile-manufacturing annex, extensively revised around a Contamination Control Strategy.",
+      "kw": "annex 1 sterile aseptic contamination control strategy ccs cleanroom grade a b c d media fill",
+      "detail": "One of the most inspection-sensitive annexes. The revised version (largely applicable from August 2023) puts a formalised Contamination Control Strategy at the centre and modernises expectations for barrier technology, environmental monitoring and aseptic process design.",
+      "applies": "Manufacturers of sterile and aseptically produced products.",
+      "points": [
+        "Formalised Contamination Control Strategy (CCS) as an organising principle",
+        "Strong emphasis on QRM across the manufacturing lifecycle",
+        "Updated cleanroom grades, monitoring and RABS/isolator expectations",
+        "High priority in current EU GMP inspections"
+      ],
+      "related": [
+        "Q9",
+        "V4-annex15"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/e05af55b-38e9-42bf-8495-194bbf0b9262_en?filename=20220825_gmp-an1_en_0.pdf"
+    },
+    {
+      "id": "Annex 2",
+      "code": "Annex 2",
+      "title": "Biological active substances & medicinal products",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "GMP specifics for biological and biotechnology-derived medicines.",
+      "kw": "annex 2 biological biotech cell therapy gene therapy atmp seed lot cell bank",
+      "detail": "Addresses the additional GMP considerations for biological medicines — variability of biological materials, seed lot and cell bank systems, and the control of biological processes. Relevant to cell and gene therapies alongside the ATMP framework.",
+      "applies": "Manufacturers of biological, biotech and advanced-therapy products.",
+      "points": [
+        "Seed lot and cell bank system controls",
+        "Handling biological variability and contamination risk",
+        "Interfaces with ATMP-specific GMP guidance",
+        "Covers both active substance and finished product stages"
+      ],
+      "related": [
+        "1394/2007",
+        "Q5"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/380fdf24-8a1e-4f65-809b-e08d990d5f9e_en?filename=2018_annex2_en.pdf"
+    },
+    {
+      "id": "Annex 3",
+      "code": "Annex 3",
+      "title": "Manufacture of radiopharmaceuticals",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "GMP for radioactive medicinal products.",
+      "kw": "annex 3 radiopharmaceuticals radioactive short half life pet",
+      "detail": "Tailors GMP to radiopharmaceuticals, where short half-lives often force release before full testing is complete and radiation protection intersects with product quality.",
+      "applies": "Radiopharmacy and radiopharmaceutical manufacturers.",
+      "points": [
+        "Release strategies for short half-life products",
+        "Balancing radiation safety with GMP",
+        "Specialised premises and handling controls"
+      ],
+      "related": [
+        "V4-annex16"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/bf281e1f-4897-469a-ba60-18d867b14a94_en?filename=2008_09_annex3_en.pdf"
+    },
+    {
+      "id": "Annex 6",
+      "code": "Annex 6",
+      "title": "Manufacture of medicinal gases",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "GMP for medicinal gases.",
+      "kw": "annex 6 medicinal gases oxygen filling cylinder",
+      "detail": "GMP requirements specific to medicinal gases, including filling operations, cylinder management and the particular contamination and cross-connection risks of gas production.",
+      "applies": "Medicinal gas fillers and manufacturers.",
+      "points": [
+        "Filling and cylinder-handling controls",
+        "Prevention of cross-connection and mix-ups",
+        "Specific labelling and traceability needs"
+      ],
+      "related": [],
+      "src": "https://health.ec.europa.eu/document/download/b9dfcd18-73d2-45f8-a3a7-e4558fdc2d58_en?filename=2009_07_annex6.pdf"
+    },
+    {
+      "id": "Annex 7",
+      "code": "Annex 7",
+      "title": "Herbal medicinal products",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "GMP for herbal medicines and herbal starting materials.",
+      "kw": "annex 7 herbal medicinal products botanical starting material",
+      "detail": "Covers the additional controls for herbal medicinal products, where the starting material is a natural substance with inherent variability and where cultivation and collection practices affect quality.",
+      "applies": "Manufacturers of herbal medicinal products.",
+      "points": [
+        "Control of natural, variable starting materials",
+        "Interface with Good Agricultural and Collection Practice",
+        "Identity and contamination controls for botanicals"
+      ],
+      "related": [],
+      "src": "https://health.ec.europa.eu/document/download/fd318dd6-2404-4e67-82b0-2324825e4d90_en?filename=vol4_an7_2008_09_en.pdf"
+    },
+    {
+      "id": "Annex 8",
+      "code": "Annex 8",
+      "title": "Sampling of starting & packaging materials",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Principles for sampling incoming materials.",
+      "kw": "annex 8 sampling starting materials packaging identity testing",
+      "detail": "Sets out the principles for representative sampling of starting and packaging materials, including identity verification of every container of starting material.",
+      "applies": "QC and incoming-goods functions.",
+      "points": [
+        "Representative sampling plans",
+        "Identity check on each container of starting material",
+        "Links to QC release decisions"
+      ],
+      "related": [
+        "V4-part1"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/22d03c04-8512-4336-89dd-556771fca388_en?filename=anx08_en.pdf"
+    },
+    {
+      "id": "Annex 11",
+      "code": "Annex 11",
+      "title": "Computerised systems",
+      "cat": "gmp",
+      "status": "upcoming",
+      "statusLabel": "revision mid-2026",
+      "scope": "GMP for computerised and IT systems — undergoing a major rewrite.",
+      "kw": "annex 11 computerised systems computer validation data integrity audit trail electronic signature cybersecurity csv",
+      "detail": "Governs validation and control of any computerised system touching GMP activities (ERP, LIMS, MES, batch systems). The current 2011 text is being replaced: a draft published July 2025 expands it roughly four-fold, adding cybersecurity, supplier oversight, expanded audit-trail scope and identity/access management. Final publication is expected mid-2026, alongside a revised Chapter 4 and the new Annex 22.",
+      "applies": "Any regulated user of GMP-relevant computerised systems, plus their IT/software vendors.",
+      "points": [
+        "2011 version currently in force; major revision expected mid-2026",
+        "Draft introduces cybersecurity as a core GMP requirement",
+        "Expanded audit-trail and periodic-review expectations",
+        "Broad scope: cloud, SaaS, spreadsheets used for GMP decisions",
+        "Rough EU counterpart to FDA 21 CFR Part 11"
+      ],
+      "related": [
+        "annex22",
+        "chapter4",
+        "Q9"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en?filename=annex11_01-2011_en.pdf"
+    },
+    {
+      "id": "chapter4",
+      "code": "Chapter 4",
+      "title": "Documentation (revised)",
+      "cat": "gmp",
+      "status": "upcoming",
+      "statusLabel": "revision mid-2026",
+      "scope": "The documentation chapter of Part I, being revised for the digital era.",
+      "kw": "chapter 4 documentation records data governance data integrity hybrid electronic paper photo video",
+      "detail": "The revised Chapter 4 redefines what counts as a GMP record — extending to image, video and audio — and embeds risk-management within a data-governance system covering paper, digital and hybrid formats. Being finalised together with Annex 11 and Annex 22.",
+      "applies": "All GMP-regulated documentation and quality systems.",
+      "points": [
+        "Broadens the definition of a GMP record",
+        "Risk-based data governance across all formats",
+        "Aligned with the concurrent Annex 11 revision",
+        "Expected mid-2026"
+      ],
+      "related": [
+        "annex11",
+        "annex22"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/104b3eb8-81a7-4858-9419-cb06562adb66_en?filename=chapter4_01-2011_en.pdf"
+    },
+    {
+      "id": "Annex 13",
+      "code": "Annex 13",
+      "title": "Investigational medicinal products",
+      "cat": "gmp",
+      "status": "superseded",
+      "statusLabel": "see 2017/1569",
+      "scope": "Historic GMP annex for IMPs, now driven by the CTR framework.",
+      "kw": "annex 13 investigational medicinal products imp clinical trial gmp",
+      "detail": "Formerly the primary GMP guidance for investigational medicinal products. Its role has largely been taken over by Commission Delegated Regulation (EU) 2017/1569 and the IMP GMP guidance under the Clinical Trials Regulation.",
+      "applies": "IMP manufacturers (refer to 2017/1569).",
+      "points": [
+        "Superseded in practice by Del. Reg. (EU) 2017/1569",
+        "Read alongside the Clinical Trials Regulation",
+        "Historic reference for IMP GMP concepts"
+      ],
+      "related": [
+        "2017/1569",
+        "536/2014"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/a0b206a0-5788-406b-9e20-e0525b16e712_en?filename=guideline_adopted_1_en_act_part1_v3.pdf"
+    },
+    {
+      "id": "V4-annex15",
+      "code": "Annex 15",
+      "title": "Qualification and validation",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Expectations for qualification of facilities/equipment and process validation.",
+      "kw": "annex 15 qualification validation dq iq oq pq process validation cleaning validation lifecycle",
+      "detail": "Defines the EU expectations for qualification (DQ/IQ/OQ/PQ) and validation of processes, cleaning, and transport, on a lifecycle basis and grounded in quality risk management.",
+      "applies": "Validation, engineering and quality functions.",
+      "points": [
+        "Lifecycle approach to process validation",
+        "Qualification stages DQ / IQ / OQ / PQ",
+        "Cleaning and transport validation",
+        "QRM-based determination of validation scope"
+      ],
+      "related": [
+        "Q9",
+        "Annex 1"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/7c6c5b3c-4902-46ea-b7ab-7608682fb68d_en?filename=2015-10_annex15.pdf"
+    },
+    {
+      "id": "V4-annex16",
+      "code": "Annex 16",
+      "title": "QP certification & batch release",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The Qualified Person's duties in certifying and releasing batches.",
+      "kw": "annex 16 qualified person qp batch release certification importation supply chain reliance",
+      "detail": "Sets out what the Qualified Person must assure before certifying a batch for release, including the full supply chain, handling of unexpected deviations, and the extent to which a QP may rely on others' GMP assessments.",
+      "applies": "Qualified Persons and the quality functions supporting release.",
+      "points": [
+        "Defines the QP certification and release decision",
+        "Full supply-chain assurance before certification",
+        "Framework for handling unexpected deviations at release",
+        "Conditions for QP reliance on third parties"
+      ],
+      "related": [
+        "2017/1572",
+        "V4-part1"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/20c41532-33d5-4635-ae80-8735d3d09fe0_en?filename=v4_an16_201510_en.pdf"
+    },
+    {
+      "id": "Annex 17",
+      "code": "Annex 17",
+      "title": "Real-time release testing & parametric release",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Conditions for RTRT and parametric release.",
+      "kw": "annex 17 real time release testing rtrt parametric release pat process analytical",
+      "detail": "Describes when and how real-time release testing and parametric release may replace end-product testing, relying on validated in-process controls and process understanding.",
+      "applies": "Sites operating RTRT or parametric release strategies.",
+      "points": [
+        "Requirements for real-time release testing",
+        "Parametric release for terminally sterilised products",
+        "Dependence on process understanding and PAT",
+        "Links to enhanced development approaches (ICH Q8)"
+      ],
+      "related": [
+        "Q8",
+        "Annex 1"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/78d31fc9-760f-4fe9-9ccd-95595ef48a71_en?filename=2018_annex17_en.pdf"
+    },
+    {
+      "id": "Annex 19",
+      "code": "Annex 19",
+      "title": "Reference & retention samples",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Rules for keeping reference and retention samples.",
+      "kw": "annex 19 reference retention samples storage retention period",
+      "detail": "Specifies the taking, storage and retention periods for reference (analytical) and retention (final pack) samples of starting materials and finished products.",
+      "applies": "QC and warehouse/quality functions.",
+      "points": [
+        "Distinguishes reference vs retention samples",
+        "Retention periods and storage conditions",
+        "Applies to starting materials and finished products"
+      ],
+      "related": [
+        "V4-part1"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/b9b0cf46-07a6-4243-b801-446ccfcd2d72_en?filename=2005_12_14_annex19_en.pdf"
+    },
+    {
+      "id": "Annex 21",
+      "code": "Annex 21",
+      "title": "Importation of medicinal products",
+      "cat": "gmp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "GMP expectations for importing medicines into the EU/EEA.",
+      "kw": "annex 21 importation import third country qp certification manufacturing import authorisation",
+      "detail": "Clarifies the GMP obligations attached to importing finished medicinal products from third countries, including the site of physical importation and the QP's certification responsibilities.",
+      "applies": "Holders of a manufacturing/import authorisation acting as importers.",
+      "points": [
+        "Defines obligations at the point of importation",
+        "QP certification of imported batches",
+        "Relationship with the manufacturing-import authorisation"
+      ],
+      "related": [
+        "V4-annex16"
+      ],
+      "src": "https://ec.europa.eu/health/document/download/e2ddfe65-7b4e-4765-b71b-4681772d2949_en"
+    },
+    {
+      "id": "annex22",
+      "code": "Annex 22",
+      "title": "Artificial intelligence (new)",
+      "cat": "gmp",
+      "status": "upcoming",
+      "statusLabel": "new · mid-2026",
+      "scope": "A brand-new annex on AI and machine learning in GMP manufacturing.",
+      "kw": "annex 22 artificial intelligence machine learning ai ml model validation static deterministic critical application",
+      "detail": "A new annex, published in draft July 2025, setting requirements for using AI/ML models in the manufacture of active substances and medicinal products — model selection, training-data quality, validation, performance monitoring and human oversight. The draft limits AI in GMP-critical applications to static, deterministic models and excludes generative AI and large language models from critical use. Expected mid-2026.",
+      "applies": "Manufacturers deploying AI/ML in GMP-critical or supporting roles.",
+      "points": [
+        "First dedicated EU GMP guidance on AI/ML",
+        "Draft restricts critical use to static, deterministic models",
+        "Excludes generative AI / LLMs from critical GMP applications",
+        "Requires defined intended use, performance metrics and human review",
+        "Finalised alongside Annex 11 and Chapter 4"
+      ],
+      "related": [
+        "annex11",
+        "chapter4"
+      ],
+      "src": "https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en"
+    },
+    {
+      "id": "2013/C 343/01",
+      "code": "2013/C 343/01",
+      "title": "Good Distribution Practice of medicinal products",
+      "cat": "gdp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The GDP guidelines for the wholesale distribution of medicines.",
+      "kw": "gdp good distribution practice wholesale storage transport cold chain temperature",
+      "detail": "Governs the quality system, storage, transport and traceability of medicinal products through the distribution chain up to supply to pharmacies and other authorised outlets.",
+      "applies": "Wholesale distributors and holders of a wholesale distribution authorisation.",
+      "points": [
+        "Quality system for distribution",
+        "Temperature control and cold-chain integrity",
+        "Qualification of customers and suppliers",
+        "Falsified-medicine and diversion safeguards"
+      ],
+      "related": [
+        "2011/62/EU",
+        "GDP-api"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.C_.2013.343.01.0001.01.ENG&toc=OJ:C:2013:343:TOC"
+    },
+    {
+      "id": "GDP-api",
+      "code": "2015/C 95/01",
+      "title": "GDP for active substances",
+      "cat": "gdp",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Distribution-practice guidance specific to active substances.",
+      "kw": "gdp active substances api distribution importation broker",
+      "detail": "Extends distribution-practice principles to active substances used in medicinal products, covering importation, storage and the roles of distributors and brokers of APIs.",
+      "applies": "Importers, distributors and brokers of active substances.",
+      "points": [
+        "GDP principles applied to APIs",
+        "Covers importation and brokering",
+        "Complements Volume 4 Part II"
+      ],
+      "related": [
+        "Vol 4 · Part II"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52015XC0321(01)&from=EN"
+    },
+    {
+      "id": "(EU) 536/2014",
+      "code": "(EU) 536/2014",
+      "title": "Clinical Trials Regulation",
+      "cat": "ct",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The Regulation governing clinical trials on medicinal products in the EU.",
+      "kw": "clinical trials regulation ctr ctis 536/2014 sponsor authorisation transparency",
+      "detail": "Replaced the earlier Clinical Trials Directive with a harmonised, Regulation-based regime operated through the Clinical Trials Information System (CTIS), with a single application dossier and coordinated assessment across Member States.",
+      "applies": "Sponsors, investigators and ethics/regulatory reviewers of clinical trials.",
+      "points": [
+        "Single EU portal and database (CTIS)",
+        "Coordinated multi-state assessment",
+        "Transparency and reporting obligations",
+        "Works with GMP for IMPs (Del. Reg. 2017/1569)"
+      ],
+      "related": [
+        "2017/1569",
+        "E6"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0536"
+    },
+    {
+      "id": "E6",
+      "code": "ICH E6 (GCP)",
+      "title": "Good Clinical Practice",
+      "cat": "ct",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The international standard for designing, conducting and reporting trials.",
+      "kw": "gcp good clinical practice ich e6 r3 trial conduct investigator sponsor data integrity",
+      "detail": "The ethical and scientific quality standard for clinical trials involving human subjects. The modernised E6(R3) reinforces a risk-based, quality-by-design approach to trial conduct and data integrity.",
+      "applies": "Sponsors, CROs, investigators and monitors.",
+      "points": [
+        "Ethical and scientific trial-conduct standard",
+        "Risk-based, quality-by-design emphasis in E6(R3)",
+        "Data integrity and subject-protection focus",
+        "Referenced by the Clinical Trials Regulation"
+      ],
+      "related": [
+        "536/2014"
+      ],
+      "src": "https://www.ich.org/page/efficacy-guidelines"
+    },
+    {
+      "id": "GVP Modules",
+      "code": "GVP Modules",
+      "title": "Good Pharmacovigilance Practices",
+      "cat": "pv",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "EMA's modular guidance on operating a pharmacovigilance system.",
+      "kw": "gvp good pharmacovigilance practices modules psmf qppv signal management psur rmp adr safety",
+      "detail": "A set of modules (I–XVI plus product-specific considerations) covering how MAHs and authorities run pharmacovigilance — from the PSMF and QPPV through signal management, risk management plans, PSURs and additional monitoring.",
+      "applies": "Marketing authorisation holders, QPPVs and competent authorities.",
+      "points": [
+        "Module I: PV systems and the PSMF",
+        "Signal management and risk management plans (RMP)",
+        "Periodic Safety Update Reports (PSUR/PBRER)",
+        "Requires a Qualified Person for Pharmacovigilance (QPPV)"
+      ],
+      "related": [
+        "2010/84/EU"
+      ],
+      "src": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/pharmacovigilance-overview/good-pharmacovigilance-practices"
+    },
+    {
+      "id": "2010/84/EU",
+      "code": "Dir 2010/84/EU",
+      "title": "Pharmacovigilance legislation",
+      "cat": "pv",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The 2010 legal reform that underpins the modern EU PV system.",
+      "kw": "pharmacovigilance legislation 2010/84 1235/2010 prac additional monitoring black triangle",
+      "detail": "Directive 2010/84/EU and Regulation (EU) 1235/2010 overhauled EU pharmacovigilance — creating the PRAC, the additional-monitoring 'black triangle', and strengthened obligations that GVP then operationalises.",
+      "applies": "MAHs and competent authorities.",
+      "points": [
+        "Established the PRAC safety committee",
+        "Introduced additional monitoring (black triangle)",
+        "Legal basis operationalised by the GVP modules",
+        "Paired with Regulation (EU) 1235/2010"
+      ],
+      "related": [
+        "GVP Modules"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010L0084"
+    },
+    {
+      "id": "2011/62/EU",
+      "code": "2011/62/EU",
+      "title": "Falsified Medicines Directive",
+      "cat": "fmd",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Measures to keep falsified medicines out of the legal supply chain.",
+      "kw": "falsified medicines directive fmd safety features supply chain integrity api gmp",
+      "detail": "Amended Directive 2001/83/EC to introduce safeguards against falsified medicines — safety features on packs, tightened controls on active-substance sourcing and GDP, and rules for online sale.",
+      "applies": "MAHs, manufacturers, importers, wholesalers and pharmacies.",
+      "points": [
+        "Mandated safety features (unique identifier + anti-tampering)",
+        "Strengthened active-substance import controls",
+        "Common logo for legal online pharmacies",
+        "Implemented in detail by Del. Reg. (EU) 2016/161"
+      ],
+      "related": [
+        "2016/161",
+        "2001/83/EC"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0062"
+    },
+    {
+      "id": "2016/161",
+      "code": "(EU) 2016/161",
+      "title": "Safety features (delegated act)",
+      "cat": "fmd",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The detailed rules for the unique identifier and anti-tampering device.",
+      "kw": "safety features delegated regulation 2016/161 unique identifier 2d barcode emvs serialisation verification",
+      "detail": "Specifies the unique identifier (2D Data Matrix) and anti-tampering device, and the end-to-end verification system (the European and national medicines verification systems) used to authenticate packs.",
+      "applies": "Manufacturers, wholesalers and dispensing pharmacies.",
+      "points": [
+        "Unique identifier encoded in a 2D Data Matrix",
+        "Anti-tampering device on the pack",
+        "Repository-based verification (EMVS/NMVS)",
+        "Pack decommissioning at dispensing"
+      ],
+      "related": [
+        "2011/62/EU"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0161"
+    },
+    {
+      "id": "(EC) 1394/2007",
+      "code": "(EC) 1394/2007",
+      "title": "Advanced Therapy Medicinal Products (ATMP)",
+      "cat": "spec",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "The dedicated framework for gene, cell and tissue-engineered therapies.",
+      "kw": "atmp advanced therapy gene therapy cell therapy car-t tissue engineered committee cat",
+      "detail": "Establishes the ATMP category and its centralised route, the Committee for Advanced Therapies (CAT), and tailored requirements reflecting the novelty and complexity of these products.",
+      "applies": "Developers and manufacturers of gene, somatic-cell and tissue-engineered therapies.",
+      "points": [
+        "Defines ATMPs and the hospital exemption",
+        "Created the Committee for Advanced Therapies (CAT)",
+        "Centralised authorisation route",
+        "Interfaces with GMP Annex 2 and biological controls"
+      ],
+      "related": [
+        "726/2004",
+        "Annex 2"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32007R1394"
+    },
+    {
+      "id": "(EC) 141/2000",
+      "code": "(EC) 141/2000",
+      "title": "Orphan medicinal products",
+      "cat": "spec",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Incentives for medicines treating rare conditions.",
+      "kw": "orphan medicinal products rare disease designation market exclusivity incentives comp",
+      "detail": "Creates orphan designation for products treating rare conditions, with incentives including protocol assistance, fee reductions and a period of market exclusivity, overseen by the COMP.",
+      "applies": "Sponsors developing treatments for rare diseases.",
+      "points": [
+        "Orphan designation criteria (prevalence / return)",
+        "Ten-year market exclusivity",
+        "Protocol assistance and fee incentives",
+        "Committee for Orphan Medicinal Products (COMP)"
+      ],
+      "related": [
+        "726/2004"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141"
+    },
+    {
+      "id": "(EC) 1901/2006",
+      "code": "(EC) 1901/2006",
+      "title": "Paediatric Regulation",
+      "cat": "spec",
+      "status": "inforce",
+      "statusLabel": "in force",
+      "scope": "Rules and incentives to ensure medicines are studied in children.",
+      "kw": "paediatric regulation children pip paediatric investigation plan pdco rewards",
+      "detail": "Requires a Paediatric Investigation Plan (PIP) for new products unless waived, overseen by the PDCO, and offers rewards such as SPC extension in exchange for paediatric development.",
+      "applies": "Applicants for new medicines and certain line extensions.",
+      "points": [
+        "Mandatory Paediatric Investigation Plan (PIP) unless waived",
+        "Paediatric Committee (PDCO) oversight",
+        "Rewards including a 6-month SPC extension",
+        "Applies to new actives, indications and formulations"
+      ],
+      "related": [
+        "726/2004"
+      ],
+      "src": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006R1901"
+    },
+    {
+      "id": "ICH Q1",
+      "code": "ICH Q1",
+      "title": "Stability testing",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "Stability study design and storage-condition requirements.",
+      "kw": "ich q1 stability testing shelf life storage conditions bracketing matrixing photostability",
+      "detail": "The stability series (being consolidated under Q1/Q5C revision) defines how stability data are generated to justify shelf life and storage conditions across climatic zones.",
+      "applies": "CMC, analytical and regulatory functions.",
+      "points": [
+        "Study design across climatic zones",
+        "Basis for shelf-life and storage claims",
+        "Bracketing and matrixing approaches"
+      ],
+      "related": [
+        "Q6"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "ICH Q2",
+      "code": "ICH Q2",
+      "title": "Analytical procedure validation",
+      "cat": "ich",
+      "status": "revised",
+      "statusLabel": "Q2(R2)",
+      "scope": "Validation of analytical procedures.",
+      "kw": "ich q2 analytical validation accuracy precision specificity linearity robustness",
+      "detail": "Defines the validation characteristics for analytical procedures. The revised Q2(R2) modernises the framework and pairs with the new Q14 on analytical procedure development.",
+      "applies": "QC and analytical development.",
+      "points": [
+        "Accuracy, precision, specificity, linearity, range",
+        "Q2(R2) modernises the approach",
+        "Paired with Q14 (analytical development)"
+      ],
+      "related": [
+        "Q14"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "ICH Q3",
+      "code": "ICH Q3",
+      "title": "Impurities",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "Impurity thresholds — Q3A/B (organic), Q3C (residual solvents), Q3D (elemental).",
+      "kw": "ich q3 impurities residual solvents elemental impurities thresholds qualification q3d",
+      "detail": "The impurities family: Q3A/B for organic impurities in substances and products, Q3C for residual solvents, and Q3D for elemental impurities with permitted daily exposures.",
+      "applies": "CMC, toxicology and QC functions.",
+      "points": [
+        "Reporting, identification and qualification thresholds",
+        "Q3C residual-solvent classes and limits",
+        "Q3D elemental impurities and PDEs",
+        "Risk-based control strategy for impurities"
+      ],
+      "related": [
+        "Q6"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "Q5",
+      "code": "ICH Q5",
+      "title": "Quality of biotech products",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "The Q5 series on biotechnological/biological product quality.",
+      "kw": "ich q5 biotech biological viral safety cell substrate comparability stability specifications",
+      "detail": "Covers quality aspects of biotech products — viral safety (Q5A), cell substrates (Q5B/D), stability (Q5C) and comparability after manufacturing changes (Q5E).",
+      "applies": "Biologics CMC and quality teams.",
+      "points": [
+        "Q5A viral safety evaluation",
+        "Q5E comparability across process changes",
+        "Underpins biosimilar and biologic lifecycle work"
+      ],
+      "related": [
+        "Annex 2"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "Q6",
+      "code": "ICH Q6",
+      "title": "Specifications",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "Setting specifications for new substances and products.",
+      "kw": "ich q6 specifications acceptance criteria test procedures chemical biological",
+      "detail": "Guides the selection of tests, procedures and acceptance criteria that constitute the specification for a new drug substance or product (Q6A chemical, Q6B biological).",
+      "applies": "CMC and regulatory functions.",
+      "points": [
+        "Justification of specifications",
+        "Q6A (chemical) and Q6B (biotech/biological)",
+        "Links tests to critical quality attributes"
+      ],
+      "related": [
+        "Q3",
+        "Q1"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "Q7",
+      "code": "ICH Q7",
+      "title": "GMP for active substances",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "The API GMP standard, adopted in the EU as Volume 4 Part II.",
+      "kw": "ich q7 api gmp active substance drug substance starting material process control",
+      "detail": "The internationally harmonised GMP standard for active pharmaceutical ingredients — the reference text behind EU Volume 4 Part II.",
+      "applies": "API manufacturers worldwide.",
+      "points": [
+        "Defines where API GMP begins",
+        "Process controls and validation for substances",
+        "Adopted as EU Volume 4 Part II"
+      ],
+      "related": [
+        "Vol 4 · Part II"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "Q8",
+      "code": "ICH Q8",
+      "title": "Pharmaceutical development",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "Quality-by-design approach to pharmaceutical development.",
+      "kw": "ich q8 pharmaceutical development quality by design qbd design space critical quality attributes",
+      "detail": "Introduces the Quality-by-Design mindset — defining the target product profile, critical quality attributes, design space and control strategy from development onward.",
+      "applies": "Formulation and process development.",
+      "points": [
+        "Quality target product profile (QTPP)",
+        "Critical quality attributes and design space",
+        "Enables enhanced regulatory flexibility"
+      ],
+      "related": [
+        "Q9",
+        "Q10",
+        "Q11"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "Q9",
+      "code": "ICH Q9",
+      "title": "Quality risk management",
+      "cat": "ich",
+      "status": "revised",
+      "statusLabel": "Q9(R1)",
+      "scope": "The framework for managing quality risk across the lifecycle.",
+      "kw": "ich q9 quality risk management qrm fmea risk assessment subjectivity risk based decision",
+      "detail": "The reference framework for quality risk management. The revised Q9(R1) addresses subjectivity in risk assessment, formality of QRM, and risk-based decision-making. Adopted within EU Volume 4 Part III.",
+      "applies": "Quality, manufacturing and validation functions.",
+      "points": [
+        "Structured risk assessment, control and review",
+        "Q9(R1) tackles subjectivity and formality of QRM",
+        "Underpins Annex 1, Annex 15 and validation scope",
+        "Adopted in EU Volume 4 Part III"
+      ],
+      "related": [
+        "Q10",
+        "Annex 1",
+        "V4-part1"
+      ],
+      "src": "https://health.ec.europa.eu/document/download/d77ad692-97ae-4a5f-acfa-e853193ef6aa_en?filename=mp_ich_q9guideline-ra_en.pdf"
+    },
+    {
+      "id": "Q10",
+      "code": "ICH Q10",
+      "title": "Pharmaceutical quality system",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "The model for an effective pharmaceutical quality system.",
+      "kw": "ich q10 pharmaceutical quality system pqs management review cape continual improvement lifecycle",
+      "detail": "Describes a comprehensive quality system spanning the product lifecycle — management responsibility, CAPA, change and knowledge management and continual improvement. Adopted in EU Volume 4 Part III and reflected in Part I Chapter 1.",
+      "applies": "Whole-site quality management.",
+      "points": [
+        "Lifecycle model of the quality system",
+        "Management review and continual improvement",
+        "Change and knowledge management",
+        "Basis for Volume 4 Part I Chapter 1"
+      ],
+      "related": [
+        "Q9",
+        "V4-part1"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "ICH Q11",
+      "code": "ICH Q11",
+      "title": "Development & manufacture of drug substances",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "QbD applied to the drug substance and selection of starting materials.",
+      "kw": "ich q11 drug substance development manufacture starting material selection control strategy",
+      "detail": "Applies development and control-strategy principles to the drug substance, including the much-referenced criteria for selecting and justifying starting materials.",
+      "applies": "Drug-substance CMC and regulatory teams.",
+      "points": [
+        "Development approaches for the drug substance",
+        "Selection and justification of starting materials",
+        "Control strategy for the active substance"
+      ],
+      "related": [
+        "Q8",
+        "Q7"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "ICH Q12",
+      "code": "ICH Q12",
+      "title": "Lifecycle management",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "Tools for managing post-approval CMC changes.",
+      "kw": "ich q12 lifecycle management post approval change established conditions plcm prior approval",
+      "detail": "Provides tools — established conditions, post-approval change management protocols and a product lifecycle management document — to manage CMC changes more predictably after approval.",
+      "applies": "Regulatory CMC and quality functions.",
+      "points": [
+        "Concept of 'established conditions'",
+        "Post-approval change management protocols",
+        "Product Lifecycle Management (PLCM) document",
+        "EU implementation has some region-specific nuances"
+      ],
+      "related": [
+        "Q10"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "ICH Q13",
+      "code": "ICH Q13",
+      "title": "Continuous manufacturing",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "Quality and regulatory considerations for continuous manufacturing.",
+      "kw": "ich q13 continuous manufacturing cm state of control residence time diversion real time",
+      "detail": "Addresses the design, control and regulatory expectations for continuous manufacturing of drug substances and products, including state of control and material traceability through the process.",
+      "applies": "Sites adopting continuous manufacturing.",
+      "points": [
+        "Control strategy for continuous processes",
+        "State of control and material traceability",
+        "Integration with RTRT and PAT"
+      ],
+      "related": [
+        "Q8",
+        "Annex 17"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "Q14",
+      "code": "ICH Q14",
+      "title": "Analytical procedure development",
+      "cat": "ich",
+      "status": "inforce",
+      "statusLabel": "adopted",
+      "scope": "An enhanced, QbD-style approach to developing analytical methods.",
+      "kw": "ich q14 analytical procedure development enhanced approach method lifecycle atp",
+      "detail": "Introduces a systematic, optionally enhanced approach to developing analytical procedures — analytical target profile and method lifecycle — paired with the revised Q2(R2) on validation.",
+      "applies": "Analytical development and QC.",
+      "points": [
+        "Analytical target profile (ATP)",
+        "Enhanced (QbD-style) method development option",
+        "Method lifecycle management",
+        "Paired with Q2(R2)"
+      ],
+      "related": [
+        "Q2"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "pheur",
+      "code": "Ph. Eur.",
+      "title": "European Pharmacopoeia",
+      "cat": "pharma",
+      "status": "revised",
+      "statusLabel": "13th ed · online",
+      "scope": "The legally binding quality standard for medicines across Europe.",
+      "kw": "european pharmacopoeia ph eur edqm monograph general chapter cep certificate of suitability edqm council of europe compendium",
+      "detail": "Published by the EDQM (Council of Europe) and legally binding in the 39 states party to the Convention. From the 12th edition it moved to an online-only format with annual editions of three issues, replacing the former three-year cycle of one edition plus eight supplements. The 13th edition is the current series — Issue 13.2 was published in July 2026 and becomes applicable on 1 April 2027. Compliance with its monographs is mandatory under Directive 2001/83/EC.",
+      "applies": "MAHs, QC laboratories and manufacturers supplying the EU/EEA.",
+      "points": [
+        "Legally binding via Directive 2001/83/EC",
+        "Monographs, general chapters and general analytical methods",
+        "Online-only annual editions since the 12th edition",
+        "Administers Certificates of Suitability (CEPs) for substance sourcing",
+        "Many general chapters harmonised with USP-NF and JP"
+      ],
+      "related": [
+        "2001/83/EC",
+        "q4b"
+      ],
+      "src": "https://www.edqm.eu/en/european-pharmacopoeia"
+    },
+    {
+      "id": "uspnf",
+      "code": "USP–NF",
+      "title": "US Pharmacopeia – National Formulary",
+      "cat": "pharma",
+      "status": "revised",
+      "statusLabel": "continuously revised",
+      "scope": "The official compendium of standards for medicines marketed in the US.",
+      "kw": "usp nf united states pharmacopeia national formulary general chapter monograph revision bulletin ira fda fd&c act elemental impurities 232 233",
+      "detail": "Continuously revised and published as USP-NF [year] with official Issues plus accelerated revisions (Revision Bulletins, Interim Revision Announcements and Errata). A publication model updated in 2025 moved official content to a regular bi-monthly online cadence. Enforceable in the US by the FDA under the Federal Food, Drug, and Cosmetic Act: where a USP monograph exists, a marketed product must conform to it.",
+      "applies": "Manufacturers and QC laboratories supplying the US market.",
+      "points": [
+        "Enforceable under the US FD&C Act",
+        "General Chapters below <1000> are requirements; <1000>+ are informational",
+        "Continuous revision via Issues, Revision Bulletins and IRAs",
+        "Key chapters: <232>/<233> elemental impurities, <71> sterility, <85> endotoxins",
+        "Harmonised chapters shared with Ph. Eur. and JP"
+      ],
+      "related": [
+        "q4b",
+        "Q3D"
+      ],
+      "src": "https://www.uspnf.com/"
+    },
+    {
+      "id": "bp",
+      "code": "BP",
+      "title": "British Pharmacopoeia",
+      "cat": "pharma",
+      "status": "revised",
+      "statusLabel": "annual edition",
+      "scope": "The UK's national compendium, incorporating Ph. Eur. texts.",
+      "kw": "british pharmacopoeia bp mhra uk monograph incorporates european pharmacopoeia",
+      "detail": "Published annually by the British Pharmacopoeia Commission (MHRA). It is the UK statutory standard and incorporates all Ph. Eur. monographs, which take precedence wherever they exist. Widely referenced internationally alongside its BP-specific monographs and formulated preparations.",
+      "applies": "Manufacturers and QC laboratories supplying the UK and BP-referencing markets.",
+      "points": [
+        "UK statutory pharmacopoeial standard",
+        "Incorporates Ph. Eur. monographs (Ph. Eur. takes precedence)",
+        "Annual edition",
+        "Adds BP-specific monographs and formulated preparations"
+      ],
+      "related": [
+        "pheur"
+      ],
+      "src": "https://www.pharmacopoeia.com/"
+    },
+    {
+      "id": "q4b",
+      "code": "PDG · ICH Q4B",
+      "title": "Pharmacopoeial harmonisation",
+      "cat": "pharma",
+      "status": "inforce",
+      "statusLabel": "ongoing",
+      "scope": "The mechanism reconciling Ph. Eur., USP-NF and JP.",
+      "kw": "pharmacopoeial harmonisation pdg discussion group ich q4b interchangeability general chapter excipient mutual recognition",
+      "detail": "The Pharmacopoeial Discussion Group (Ph. Eur., USP and JP, with membership expanding) harmonises selected general chapters and excipient monographs. ICH Q4B then evaluates those harmonised texts and issues annexes recommending their interchangeability across ICH regions, so a test performed to one pharmacopoeia can be accepted by the others.",
+      "applies": "Analytical and regulatory teams operating across regions.",
+      "points": [
+        "PDG members: Ph. Eur., USP and JP (expanding)",
+        "ICH Q4B annexes confer interchangeability across regions",
+        "Covers general chapters (dissolution, sterility, endotoxins) and excipients",
+        "Reduces duplicate compendial testing between markets"
+      ],
+      "related": [
+        "pheur",
+        "uspnf"
+      ],
+      "src": "https://www.ich.org/page/quality-guidelines"
+    },
+    {
+      "id": "ISO 9001",
+      "code": "ISO 9001",
+      "title": "Quality management systems — Requirements",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2015",
+      "scope": "The generic QMS standard underpinning sector-specific ones.",
+      "kw": "iso 9001 quality management system qms process approach risk based thinking pdca certification",
+      "detail": "The general-purpose quality-management-system standard used across all industries. In the medicines world it provides the structural backbone that sector-specific standards such as ISO 13485 and ISO 15378 build upon, and it is frequently required of suppliers and service providers.",
+      "applies": "Any organisation certifying a quality management system, including suppliers.",
+      "points": [
+        "Process approach and risk-based thinking",
+        "Plan-Do-Check-Act improvement cycle",
+        "Basis for ISO 13485 and ISO 15378",
+        "Certifiable by accredited certification bodies"
+      ],
+      "related": [
+        "iso13485",
+        "iso15378"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%209001"
+    },
+    {
+      "id": "iso13485",
+      "code": "ISO 13485",
+      "title": "Medical devices — QMS",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2016",
+      "scope": "The quality management system standard for medical devices.",
+      "kw": "iso 13485 medical devices quality management system qms mdr notified body design controls",
+      "detail": "The QMS standard for organisations across the medical-device lifecycle. Widely used to demonstrate conformity with regulatory requirements, including as a route toward EU MDR compliance, and central for anyone bridging from pharma into device quality.",
+      "applies": "Medical-device manufacturers, suppliers and service providers.",
+      "points": [
+        "Regulatory-focused QMS for medical devices",
+        "Supports EU MDR and other market requirements",
+        "Emphasis on design controls, risk and traceability",
+        "Often required contractually across the device supply chain"
+      ],
+      "related": [
+        "iso14971",
+        "iso9001"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2013485"
+    },
+    {
+      "id": "iso14971",
+      "code": "ISO 14971",
+      "title": "Medical devices — Risk management",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2019",
+      "scope": "Application of risk management to medical devices.",
+      "kw": "iso 14971 medical devices risk management benefit risk hazard harm risk control mdr",
+      "detail": "The recognised process for identifying hazards, estimating and evaluating risk, controlling it and monitoring effectiveness across a device's lifecycle. Its benefit-risk framework is expected by EU MDR and FDA alike.",
+      "applies": "Medical-device manufacturers and their quality/regulatory teams.",
+      "points": [
+        "Lifecycle risk management process for devices",
+        "Benefit-risk determination",
+        "Aligned with EU MDR expectations",
+        "Complements ISO 13485"
+      ],
+      "related": [
+        "iso13485",
+        "Q9"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2014971"
+    },
+    {
+      "id": "ISO 14644",
+      "code": "ISO 14644",
+      "title": "Cleanrooms & controlled environments",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "series",
+      "scope": "Classification and control of cleanroom air cleanliness.",
+      "kw": "iso 14644 cleanroom controlled environment classification particle monitoring iso class 5 7 8 annex 1",
+      "detail": "A multi-part series covering the classification of air cleanliness by particle concentration (Part 1), monitoring (Part 2) and related design and operation. It underpins the cleanroom grading referenced in EU GMP Annex 1 (ISO classes mapping to Grades A–D).",
+      "applies": "Sterile and controlled-environment manufacturing and their QA/engineering.",
+      "points": [
+        "Part 1: classification by airborne particle concentration",
+        "Cross-referenced by EU GMP Annex 1 cleanroom grades",
+        "Monitoring and design guidance across the series",
+        "Basis for environmental qualification"
+      ],
+      "related": [
+        "Annex 1"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2014644"
+    },
+    {
+      "id": "iso15378",
+      "code": "ISO 15378",
+      "title": "Primary packaging materials for medicines",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2017",
+      "scope": "GMP-aligned QMS for primary packaging materials.",
+      "kw": "iso 15378 primary packaging materials medicinal products gmp glass rubber plastic container closure",
+      "detail": "Combines ISO 9001 requirements with GMP-specific provisions for manufacturers of primary packaging materials (glass, rubber, plastic, aluminium) that contact the product. A common certification basis for container-closure suppliers.",
+      "applies": "Manufacturers and suppliers of primary packaging (container-closure) materials.",
+      "points": [
+        "ISO 9001 plus GMP-specific requirements",
+        "Covers glass, rubber, plastic and metal primary packaging",
+        "Widely used to qualify container-closure suppliers",
+        "Supports supply-chain GMP assurance"
+      ],
+      "related": [
+        "iso9001"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2015378"
+    },
+    {
+      "id": "ISO 11137",
+      "code": "ISO 11137",
+      "title": "Sterilization — Radiation",
+      "cat": "iso",
+      "status": "inforce",
+      "statusLabel": "series",
+      "scope": "Validation and control of radiation sterilization.",
+      "kw": "iso 11137 sterilization radiation gamma e-beam x-ray dose setting bioburden health care products",
+      "detail": "The standard family for developing, validating and routinely controlling a radiation sterilization process (gamma, electron beam, X-ray) for health care products, including sterilization dose establishment.",
+      "applies": "Manufacturers using radiation sterilization; sterile QA.",
+      "points": [
+        "Radiation sterilization validation and control",
+        "Sterilization dose establishment methods",
+        "Applies to gamma, e-beam and X-ray",
+        "Part of the health-care-product sterilization suite"
+      ],
+      "related": [
+        "iso11135",
+        "iso17665"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2011137"
+    },
+    {
+      "id": "iso11135",
+      "code": "ISO 11135",
+      "title": "Sterilization — Ethylene oxide",
+      "cat": "iso",
+      "status": "inforce",
+      "statusLabel": "2014",
+      "scope": "Validation and control of EO sterilization.",
+      "kw": "iso 11135 sterilization ethylene oxide eo eto validation residuals health care products",
+      "detail": "Requirements for the development, validation and routine control of ethylene oxide sterilization processes for health care products, including the management of EO residuals.",
+      "applies": "Manufacturers using EO sterilization.",
+      "points": [
+        "EO sterilization validation and routine control",
+        "Management of ethylene oxide residuals",
+        "Read with ISO 10993-7 for residual limits"
+      ],
+      "related": [
+        "iso17665",
+        "iso10993"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2011135"
+    },
+    {
+      "id": "iso17665",
+      "code": "ISO 17665",
+      "title": "Sterilization — Moist heat",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2024",
+      "scope": "Validation and control of moist-heat (steam) sterilization.",
+      "kw": "iso 17665 sterilization moist heat steam autoclave validation health care products",
+      "detail": "Requirements for the development, validation and routine control of moist-heat (steam) sterilization processes for health care products.",
+      "applies": "Manufacturers using steam sterilization; sterile QA.",
+      "points": [
+        "Moist-heat (steam) sterilization validation",
+        "Routine process control requirements",
+        "Complements EU GMP Annex 1 sterile expectations"
+      ],
+      "related": [
+        "iso11137",
+        "Annex 1"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2017665"
+    },
+    {
+      "id": "iso10993",
+      "code": "ISO 10993",
+      "title": "Biological evaluation of medical devices",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "series",
+      "scope": "Biocompatibility assessment of medical devices.",
+      "kw": "iso 10993 biological evaluation biocompatibility medical devices cytotoxicity sensitization eo residuals extractables leachables",
+      "detail": "A large series governing the biological evaluation (biocompatibility) of medical devices within a risk-management process — including Part 1 (evaluation and testing within a risk framework) and Part 7 (EO sterilization residuals).",
+      "applies": "Medical-device manufacturers and toxicology/regulatory teams.",
+      "points": [
+        "Biocompatibility evaluation within a risk framework",
+        "Part 1 sets the overall evaluation approach",
+        "Part 7 covers ethylene oxide residual limits",
+        "Integral to EU MDR device safety files"
+      ],
+      "related": [
+        "iso14971",
+        "iso11135"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2010993"
+    },
+    {
+      "id": "iso17025",
+      "code": "ISO/IEC 17025",
+      "title": "Testing & calibration laboratories",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2017",
+      "scope": "Competence of testing and calibration laboratories.",
+      "kw": "iso iec 17025 testing calibration laboratory competence accreditation measurement uncertainty impartiality",
+      "detail": "The standard against which testing and calibration laboratories are accredited to demonstrate technical competence and generate valid results. Relevant when qualifying external QC or calibration providers.",
+      "applies": "QC/contract laboratories and those qualifying them.",
+      "points": [
+        "Accreditation basis for lab competence",
+        "Covers impartiality, method validation and measurement uncertainty",
+        "Used to qualify external test and calibration providers",
+        "Complements GMP QC expectations"
+      ],
+      "related": [
+        "V4-part1"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2017025"
+    },
+    {
+      "id": "iso20387",
+      "code": "ISO 20387",
+      "title": "Biobanking",
+      "cat": "iso",
+      "status": "inforce",
+      "statusLabel": "2018",
+      "scope": "General requirements for biobanking.",
+      "kw": "iso 20387 biobanking biological material biospecimen cell therapy competence quality",
+      "detail": "General requirements for the competence, impartiality and consistent operation of biobanks handling biological material and associated data — relevant where cell and gene therapy supply chains depend on well-controlled biological source material.",
+      "applies": "Biobanks and ATMP/cell-therapy supply chains.",
+      "points": [
+        "Competence and quality requirements for biobanks",
+        "Control of biological material and associated data",
+        "Relevant to cell and gene therapy source material",
+        "Complements GMP Annex 2 biological controls"
+      ],
+      "related": [
+        "Annex 2",
+        "1394/2007"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2020387"
+    },
+    {
+      "id": "ISO 19011",
+      "code": "ISO 19011",
+      "title": "Auditing management systems",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2018",
+      "scope": "Guidelines for auditing management systems.",
+      "kw": "iso 19011 auditing management systems audit programme auditor competence internal audit",
+      "detail": "Guidance on managing audit programmes, conducting audits and evaluating auditor competence. A practical reference for internal audit and self-inspection functions across quality systems.",
+      "applies": "Internal audit, self-inspection and supplier-audit functions.",
+      "points": [
+        "Audit programme management",
+        "Conduct of audits and evidence gathering",
+        "Auditor competence and evaluation",
+        "Supports GMP self-inspection (Volume 4 Chapter 9)"
+      ],
+      "related": [
+        "V4-part1"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2019011"
+    },
+    {
+      "id": "ISO 31000",
+      "code": "ISO 31000",
+      "title": "Risk management — Guidelines",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2018",
+      "scope": "Generic principles and framework for risk management.",
+      "kw": "iso 31000 risk management principles framework process enterprise risk",
+      "detail": "A high-level, sector-neutral framework for managing risk at the organisational level. It sits above the product-quality focus of ICH Q9 and the device focus of ISO 14971, providing common vocabulary and principles.",
+      "applies": "Organisational and enterprise risk management.",
+      "points": [
+        "Principles, framework and process for risk management",
+        "Sector-neutral and organisation-wide",
+        "Complements ICH Q9 (product quality) and ISO 14971 (devices)",
+        "Common risk vocabulary"
+      ],
+      "related": [
+        "Q9",
+        "iso14971"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2031000"
+    },
+    {
+      "id": "ISO/IEC 27001",
+      "code": "ISO/IEC 27001",
+      "title": "Information security management",
+      "cat": "iso",
+      "status": "revised",
+      "statusLabel": "2022",
+      "scope": "Requirements for an information security management system.",
+      "kw": "iso iec 27001 information security management system isms data protection cybersecurity controls annex 11",
+      "detail": "The certifiable standard for an information security management system. Increasingly relevant to GMP as the revised Annex 11 elevates cybersecurity and IT-security evidence to inspectable GMP concerns.",
+      "applies": "IT/security and quality functions in regulated environments.",
+      "points": [
+        "Certifiable ISMS requirements",
+        "Risk-based information security controls",
+        "Growing overlap with the revised GMP Annex 11",
+        "Relevant to computerised-system and data integrity assurance"
+      ],
+      "related": [
+        "annex11"
+      ],
+      "src": "https://www.iso.org/search.html?q=ISO%2027001"
+    }
+  ]
+}
